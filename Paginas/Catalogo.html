@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora fotografías deportivas, encuentra tu partido y solicita tus imágenes favoritas en FOTOSPORT.">
+  <title>Galería y partidos | FOTOSPORT</title>
+  <link rel="stylesheet" href="../estilos/estilos.css"><script src="../Java/animaciones.js" defer></script>
+</head>
+<body class="inner-page">
+<header class="topbar">
+  <a class="brand" href="principal.html"><span class="brand-mark">●</span> FOTO<span>SPORT</span></a>
+  <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="main-nav"><a href="principal.html">INICIO</a><a class="active" href="Catalogo.html">GALERÍA</a><a href="#partidos">PARTIDOS</a><a href="Acerca.html">NOSOTROS</a><a href="Contactanos.html">CONTACTO</a></nav>
+  <a class="nav-cta" href="#galeria">ENCUENTRA TUS FOTOS ↗</a>
+</header>
+<main>
+  <section class="inner-hero catalog-hero"><div class="inner-hero-content"><span class="eyebrow">FOTOSPORT / ARCHIVO DEPORTIVO</span><h1>CADA PARTIDO<br>TIENE SU <em>HISTORIA.</em></h1><p>Explora los encuentros, encuentra tus mejores jugadas y guarda los momentos que merecen quedarse contigo.</p><a class="lime-button" href="#galeria">EXPLORAR GALERÍA ↘</a></div></section>
+
+  <section class="match-section" id="partidos">
+    <div class="section-heading reveal"><span class="eyebrow">ARCHIVO DE COMPETENCIA</span><h2>PARTIDOS <em>DESTACADOS</em></h2><p>Selecciona un encuentro para explorar sus fotografías.</p></div>
+    <div class="match-grid">
+      <article class="match-card reveal"><div class="match-image" style="background-image:url('../imagenes/futbol13.jpg')"><span class="match-tag">GALERÍA DISPONIBLE</span></div><div class="match-info"><span class="eyebrow">FÚTBOL / COMPETENCIA</span><h3>Jornada deportiva</h3><p>Encuentra las acciones y momentos destacados del encuentro.</p><button class="outline-button" data-match-filter="todos">VER FOTOGRAFÍAS ↗</button></div></article>
+      <article class="match-card reveal"><div class="match-image" style="background-image:url('../imagenes/futbol15.jpg')"><span class="match-tag">SELECCIÓN DE FOTOS</span></div><div class="match-info"><span class="eyebrow">FÚTBOL / ACCIÓN</span><h3>Momentos de cancha</h3><p>Una selección de jugadas, retratos y emociones deportivas.</p><button class="outline-button" data-match-filter="accion">VER ACCIÓN ↗</button></div></article>
+      <article class="match-card reveal"><div class="match-image" style="background-image:url('../imagenes/futbol17.jpg')"><span class="match-tag">FOTOS DESTACADAS</span></div><div class="match-info"><span class="eyebrow">FÚTBOL / GALERÍA</span><h3>Pasión por el juego</h3><p>Revive la intensidad de cada instante dentro del campo.</p><button class="outline-button" data-match-filter="jugadores">VER JUGADORES ↗</button></div></article>
+    </div>
+    <p class="data-note">Las tarjetas son ejemplos de presentación. Agrega los nombres reales, fechas y equipos cuando registres cada partido.</p>
+  </section>
+
+  <section class="gallery-section" id="galeria">
+    <div class="section-heading reveal"><span class="eyebrow">FOTOGRAFÍAS FOTOSPORT</span><h2>ENCUENTRA TU <em>MOMENTO.</em></h2><p>Filtra la galería o busca por nombre y número de camiseta.</p></div>
+    <div class="gallery-tools reveal">
+      <label class="search-box"><span>⌕</span><input id="playerSearch" type="search" placeholder="Buscar jugador, número o jugada..." autocomplete="off"><kbd>BUSCAR</kbd></label>
+      <div class="filter-row" role="group" aria-label="Filtrar fotografías"><button class="filter-chip active" data-filter="todos">Todas</button><button class="filter-chip" data-filter="accion">Acción</button><button class="filter-chip" data-filter="jugadores">Jugadores</button><button class="filter-chip" data-filter="momentos">Momentos</button></div>
+      <p class="results-count" id="resultsCount" aria-live="polite">18 fotografías</p>
+    </div>
+    <div class="pro-gallery" id="photoGallery">
+      <article class="gallery-item" data-category="accion" data-player="Jugador 10" data-number="10" data-title="Disputa por el balón"><button class="photo-open" aria-label="Ampliar fotografía: Disputa por el balón"><img src="../imagenes/futbol1.jpg" alt="Acción de juego en fútbol" loading="lazy"><span class="photo-overlay"><b>DISPUTA POR EL BALÓN</b><small>ACCIÓN DE JUEGO · #10</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="momentos" data-player="Jugador 7" data-number="7" data-title="Celebración"><button class="photo-open" aria-label="Ampliar fotografía: Celebración"><img src="../imagenes/futbol2.jpg" alt="Momento deportivo de fútbol" loading="lazy"><span class="photo-overlay"><b>CELEBRACIÓN</b><small>MOMENTOS · #7</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="accion" data-player="Jugador 9" data-number="9" data-title="Duelo deportivo"><button class="photo-open" aria-label="Ampliar fotografía: Duelo deportivo"><img src="../imagenes/futbol3.jpg" alt="Duelo deportivo en cancha" loading="lazy"><span class="photo-overlay"><b>DUELO DEPORTIVO</b><small>ACCIÓN · #9</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="jugadores" data-player="Jugador 1" data-number="1" data-title="Retrato en cancha"><button class="photo-open" aria-label="Ampliar fotografía: Retrato en cancha"><img src="../imagenes/futbol4.jpg" alt="Jugador en cancha" loading="lazy"><span class="photo-overlay"><b>RETRATO EN CANCHA</b><small>JUGADORES · #1</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="momentos" data-player="Jugador 11" data-number="11" data-title="Pasión y entrega"><button class="photo-open" aria-label="Ampliar fotografía: Pasión y entrega"><img src="../imagenes/futbol5.jpg" alt="Esfuerzo de un deportista" loading="lazy"><span class="photo-overlay"><b>PASIÓN Y ENTREGA</b><small>MOMENTOS · #11</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="accion" data-player="Jugador 8" data-number="8" data-title="Historias de fútbol"><button class="photo-open" aria-label="Ampliar fotografía: Historias de fútbol"><img src="../imagenes/futbol6.jpg" alt="Partido de fútbol" loading="lazy"><span class="photo-overlay"><b>HISTORIAS DE FÚTBOL</b><small>ACCIÓN · #8</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="jugadores" data-player="Jugador 5" data-number="5" data-title="Enfoque total"><button class="photo-open" aria-label="Ampliar fotografía: Enfoque total"><img src="../imagenes/futbol7.jpg" alt="Jugador concentrado durante el partido" loading="lazy"><span class="photo-overlay"><b>ENFOQUE TOTAL</b><small>JUGADORES · #5</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="accion" data-player="Jugador 4" data-number="4" data-title="La jugada"><button class="photo-open" aria-label="Ampliar fotografía: La jugada"><img src="../imagenes/futbol9.jpg" alt="Jugada de fútbol" loading="lazy"><span class="photo-overlay"><b>LA JUGADA</b><small>ACCIÓN · #4</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="momentos" data-player="Jugador 6" data-number="6" data-title="Un instante único"><button class="photo-open" aria-label="Ampliar fotografía: Un instante único"><img src="../imagenes/futbol10.jpg" alt="Instante de un encuentro deportivo" loading="lazy"><span class="photo-overlay"><b>UN INSTANTE ÚNICO</b><small>MOMENTOS · #6</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="jugadores" data-player="Jugador 12" data-number="12" data-title="Protagonistas"><button class="photo-open" aria-label="Ampliar fotografía: Protagonistas"><img src="../imagenes/futbol13.jpg" alt="Deportistas protagonistas" loading="lazy"><span class="photo-overlay"><b>PROTAGONISTAS</b><small>JUGADORES · #12</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="accion" data-player="Jugador 3" data-number="3" data-title="Intensidad"><button class="photo-open" aria-label="Ampliar fotografía: Intensidad"><img src="../imagenes/futbol14.jpg" alt="Intensidad de un partido" loading="lazy"><span class="photo-overlay"><b>INTENSIDAD</b><small>ACCIÓN · #3</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="momentos" data-player="Jugador 2" data-number="2" data-title="El recuerdo"><button class="photo-open" aria-label="Ampliar fotografía: El recuerdo"><img src="../imagenes/futbol15.jpg" alt="Recuerdo deportivo" loading="lazy"><span class="photo-overlay"><b>EL RECUERDO</b><small>MOMENTOS · #2</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="accion" data-player="Jugador 14" data-number="14" data-title="En plena competencia"><button class="photo-open" aria-label="Ampliar fotografía: En plena competencia"><img src="../imagenes/futbol17.jpg" alt="Competencia de fútbol" loading="lazy"><span class="photo-overlay"><b>EN PLENA COMPETENCIA</b><small>ACCIÓN · #14</small><i>VER FOTO ↗</i></span></button></article>
+      <article class="gallery-item" data-category="jugadores" data-player="Jugador 13" data-number="13" data-title="La concentración"><button class="photo-open" aria-label="Ampliar fotografía: La concentración"><img src="../imagenes/futbol87.jpg" alt="Concentración de jugador" loading="lazy"><span class="photo-overlay"><b>LA CONCENTRACIÓN</b><small>JUGADORES · #13</small><i>VER FOTO ↗</i></span></button></article>
+
+      <article class="gallery-item" data-category="accion" data-player="" data-number="52 6" data-title="Duelo por el balón">
+        <button class="photo-open" aria-label="Ampliar fotografía: Duelo por el balón">
+          <img src="../imagenes/IMG_8220.webp" alt="Dos futbolistas disputan el balón durante un partido" loading="lazy">
+          <span class="photo-overlay"><b>DUELO POR EL BALÓN</b><small>ACCIÓN DE PARTIDO · #52 / #6</small><i>VER FOTO ↗</i></span>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="accion" data-player="" data-number="52" data-title="Disputa en el mediocampo">
+        <button class="photo-open" aria-label="Ampliar fotografía: Disputa en el mediocampo">
+          <img src="../imagenes/IMG_8226.webp" alt="Jugadores disputan el balón en el campo de fútbol" loading="lazy">
+          <span class="photo-overlay"><b>DISPUTA EN EL MEDIOCAMPO</b><small>ACCIÓN DE PARTIDO · #52</small><i>VER FOTO ↗</i></span>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="momentos" data-player="" data-number="7 10" data-title="Unión de equipo">
+        <button class="photo-open" aria-label="Ampliar fotografía: Unión de equipo">
+          <img src="../imagenes/IMG_3947.webp" alt="Equipo de fútbol reunido en una charla antes del juego" loading="lazy">
+          <span class="photo-overlay"><b>UNIÓN DE EQUIPO</b><small>MOMENTOS · #7 / #10</small><i>VER FOTO ↗</i></span>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="accion" data-player="" data-number="17" data-title="Protección del balón">
+        <button class="photo-open" aria-label="Ampliar fotografía: Protección del balón">
+          <img src="../imagenes/IMG_8180.webp" alt="Futbolista protege el balón ante la marca de un rival" loading="lazy">
+          <span class="photo-overlay"><b>PROTECCIÓN DEL BALÓN</b><small>ACCIÓN DE PARTIDO · #17</small><i>VER FOTO ↗</i></span>
+        </button>
+      </article>
+    </div>
+    <div class="empty-state" id="emptyState" hidden>No encontramos fotografías con esa búsqueda. Prueba con otro nombre o número.</div>
+  </section>
+
+  <section class="catalog-section" id="paquetes"><div class="section-heading reveal"><span class="eyebrow">CONSERVA TUS MEJORES JUGADAS</span><h2>ELIGE TU <em>PAQUETE.</em></h2><p>Selecciona una opción y solicita tu pedido directamente por WhatsApp.</p></div>
+    <div class="package-grid">
+      <article class="package-card reveal"><img src="../imagenes/futbol2.jpg" alt="Fotografía individual" loading="lazy"><div><span class="eyebrow">PARA EMPEZAR</span><h3>Foto individual</h3><p>1 fotografía digital</p><strong>S/ 3.00</strong><a class="lime-button wa-order" data-package="Foto individual - 1 fotografía - S/ 3.00" href="#">PEDIR POR WHATSAPP ↗</a></div></article>
+      <article class="package-card reveal"><img src="../imagenes/futbol3.jpg" alt="Paquete de tres fotos" loading="lazy"><div><span class="eyebrow">TUS FAVORITAS</span><h3>Paquete pequeño</h3><p>3 fotografías digitales</p><strong>S/ 7.00</strong><a class="lime-button wa-order" data-package="Paquete pequeño - 3 fotografías - S/ 7.00" href="#">PEDIR POR WHATSAPP ↗</a></div></article>
+      <article class="package-card featured reveal"><span class="popular-label">MÁS ELEGIDO</span><img src="../imagenes/futbol4.jpg" alt="Paquete de diez fotos" loading="lazy"><div><span class="eyebrow">MÁS MOMENTOS</span><h3>Paquete mediano</h3><p>10 fotografías digitales</p><strong>S/ 18.00</strong><a class="lime-button wa-order" data-package="Paquete mediano - 10 fotografías - S/ 18.00" href="#">PEDIR POR WHATSAPP ↗</a></div></article>
+      <article class="package-card reveal"><img src="../imagenes/futbol5.jpg" alt="Paquete de veinte fotos" loading="lazy"><div><span class="eyebrow">COLECCIÓN COMPLETA</span><h3>Paquete grande</h3><p>20 fotografías digitales</p><strong>S/ 30.00</strong><a class="lime-button wa-order" data-package="Paquete grande - 20 fotografías - S/ 30.00" href="#">PEDIR POR WHATSAPP ↗</a></div></article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><a class="brand" href="principal.html">● FOTO<span>SPORT</span></a><p>Fotografía deportiva.<br>Pasión por capturar cada momento.</p></div><div><h3>CONTACTO</h3><p>WhatsApp: +51 999 999 999</p><p>Correo: tucorreo@gmail.com</p></div><div><h3>EXPLORA</h3><a href="principal.html">Inicio</a><a href="#galeria">Galería</a><a href="#partidos">Partidos</a><a href="#paquetes">Paquetes</a></div><div><h3>SÍGUENOS</h3><p>Conecta con nosotros y revive cada jugada.</p><div class="footer-socials"><a href="#" aria-label="Instagram">IG</a><a href="https://wa.me/51999999999" aria-label="WhatsApp">WA</a><a href="#" aria-label="Facebook">f</a></div></div></div><div class="footer-legal">© 2026 FOTOSPORT · TODOS LOS DERECHOS RESERVADOS</div></footer>
+<div class="lightbox" id="photoLightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Cerrar">×</button><button class="lightbox-prev" aria-label="Fotografía anterior">‹</button><figure><img src="" alt=""><figcaption></figcaption></figure><button class="lightbox-next" aria-label="Fotografía siguiente">›</button></div>
+<a class="floating-whatsapp" href="https://wa.me/51999999999?text=Hola%20FOTOSPORT,%20quiero%20informaci%C3%B3n%20sobre%20las%20fotograf%C3%ADas." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WA</a>
+</body></html>
